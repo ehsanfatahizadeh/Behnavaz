@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Zolfonoon">
+
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_zolfonoon"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/zolfonoon_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+
+    <TextView
+        android:id="@+id/textView28"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_zolfonoon"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="جلال ذوالفنون"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_zolfonoon"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView3jalal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="او در سال هزار و سیصد و شانزده در آباده متولد شد. در کودکی به همراه خانواده‌اش به تهران آمد و فراگیری موسیقی را در ده سالگی در خانواده ای اهل موسیقی شروع کرد. برای ادامهٔ تحصیل به هنرستان موسیقی ملی رفت و در آنجا با سازهای دیگر چون تار و ویلن آشنا شد. ویلن را نزد برادرش محمود ذوالفنون آموخت. در هنرستان از رهنمودهای موسی معروفی در زمینه تکنیک سه‌تار برخوردار شد. هم‌زمان با تأسیس رشته موسیقی در دانشکده هنرهای زیبا، به آنجا راه یافت. آشنایی با شخصیت‌های موسیقی ملی ایران از جمله نورعلیخان برومند و دکتر داریوش صفوت، شناخت تازه‌ای از موسیقی اصیل ایران و امکانات وسیع سه‌تار برای وی به ارمغان آورد و از سال هزار و سیصد و جهل و شش  فعالیت خود را روی سه‌تار متمرکز کرد. او از روش‌های اساتیدی چون ابوالحسن صبا، ارسلان درگاهی و همچنین راهنمایی‌های احمد عبادی بهره یافت. پس از پایان دانشکده در همان جا و در مرکز حفظ و اشاعه موسیقی ملی به تدریس سه‌تار پرداخت. در این سال‌ها از راهنمایی یوسف فروتن و سعید هرمزی که از نوازندگان قدیمی سه‌تار بودند برخوردار گردید. "
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView36jalal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="جلال ذوالفنون آثار نوشتاری و صوتی فراوانی در زمینهٔ موسیقی ایرانی از خود به جای گذاشته که از بین آنها می‌توان آلبوم‌های گل صدبرگ و آتش در نیستان با صدای شهرام ناظری را نام برد. همچنین از دیگر آثار او می‌توان به مستانه، سرمستان و شب عاشقان با صدای علیرضا افتخاری و آلبوم شیدایی با صدای صدیق تعریف اشاره کرد. ذوالفنون سالیان متمادی در زمینه تحقیق و تتبع گام برداشت و کوشید جوانان را با این قلمرو آشنا کند. مهم‌ترین کار وی پس از تحقیق، تدریس بود. کتابی با عنوان گل صدبرگ به کوشش سروش قهرمانلو که مجموعه‌ای از نوشته‌ها و خاطراتش درباره موسیقی است، از او منتشر شده‌است . "
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView37jalal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="جلال ذوالفنون در بیست و هشتم اسفند ماه سال هزار و سیصد و نود در اثر خونریزی داخلی پس از جراحی قلب باز، در بیمارستان البرز کرج درگذشت و به وصیت خودش وبا حضور دوستاران و خویشانش در قبرستان امامزاده طاهر کرج دفن شدند"
+                android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/textViewfe37jalaleee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="منابع"
+                android:textSize="18dp"
+                 />
+            <TextView
+                android:id="@+id/textVdddddiewfdde37jalaleee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="40dp"
+                android:text="http://www.zolfonoon.ir/"
+                android:gravity="right"
+                />
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

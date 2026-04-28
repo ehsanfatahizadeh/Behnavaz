@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Talaei">
+
+
+    <TextView
+        android:id="@+id/textView28talaei"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_talaei"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="داریوش طلایی"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_talaei"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/talaei_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_talaei"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView35talaei"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="داریوش طلایی در بیست و شش بهمن سال هزار و سیصد و سی و یک  در خانواده‌ای علاقه‌مند به موسیقی متولد شد. او از یازده سالگی به هنرستان موسیقی رفت و به تحصیل موسیقی کلاسیک غربی و موسیقی ایرانی با ساز تخصصی تار پرداخت. شروع آموختن تار در همان هنرستان نزد علی‌اکبر شهنازی باعث علاقه خاص او به ساز تار و موسیقی ایرانی شد. پس از گرفتن دیپلم هنرستان همزمان به تحصیل در رشته موسیقی دانشکده هنرهای زیبای دانشگاه تهران و کار در مرکز حفظ و اشاعه موسیقی پرداخت. در این مرکز با تشکیل و سرپرستی گروه موسیقی برنامه هایی از موسیقی اصیل ایرانی در چندین دوره جشن هنر شیراز اجرا کرد. داریوش طلایی طی این دوران نزد استادانی چون علی اکبر شهنازی، نور علی برومند، عبدالله دوامی، یوسف فروتن و سعید هرمزی به تکمیل آموخته های خود در سنت ها و مکاتب مختلف موسیقی دستگاهی ایرانی پرداخت. پس از اتمام تحصیلات دانشگاه او از سال هزار و سیصد و پنجاه و پنج  در دانشگاه تهران به عنوان عضو هیئت علمی دانشگاه موسیقی ایرانی تدریس کرد. وی در سال هزار و سیصد و پنجاه و هشت  با دریافت بورسیه از دولت فرانسه برای ادامه تحصیل عازم کشور فرانسه شد و ضمن تحصیل موسیقی شناسی تا مقطع دکتری در دانشگاه نانتر به شناساندن موسیقی ایرانی از طریق تدریس، اجرای کنسرت و انتشار موسیقی ایرانی در اروپا و امریکا پرداخت. داریوش طلایی از زمان بازگشت به ایران در سال هزار و سیصد و هفتاد و یک  تا کنون عضو هیئت علمی گروه موسیقی دانشگاه تهران است و طی این سالها ضمن تدریس در دانشگاه به تالیف آثار موسیقی و اجرای کنسرت پرداخته است. "
+                android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/textVieew35talaeeie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="منابع"
+                android:textSize="18dp"
+                 />
+
+            <TextView
+                android:id="@+id/textVidddddeew3ed5talaeeie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="  کتاب تحلیل ردیف دانشگاه تهران"
+                />
+            <TextView
+                android:id="@+id/twwwwwwwextViwefdddddeew3ed5talaeeie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="مجله شهر نازدار"
+                android:layout_marginBottom="40dp"
+                />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

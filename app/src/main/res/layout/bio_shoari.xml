@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Shoari">
+
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_shoari"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/shoari_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <TextView
+        android:id="@+id/textView28shoari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_shoari"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="مسعود شعاری"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_shoari"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView35shoari"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="مسعود شعاری در سال هزار و سیصد و چهل  در تهران متولد شد. موسیقی را از کودکی و با فراگیری سنتور نزد منیژه علی‌پور آغاز کرد. سپس نزد داریوش طلایی به فراگیری سه‌تار پرداخت و از سال هزار و سیصد و شصت و یک  آموزش ردیف موسیقی ایران و فراگیری تار را نزد محمدرضا لطفی آغاز نمود. همچنین قطعات بسیاری از موسیقی قدما را نزد استاد اصغر بهاری آموخت. وی سپس به کمک اساتیدی چون استاد مهدی کمالیان و محمود هاشمی به پژوهش و بازسازی مکاتب سه‌تار نوازی قدما نظیر صبا، هرمزی، فروتن، عبادی و غیره پرداخت که دو آلبوم شباهنگ و کاروان صبا حاصل این دوره از فعالیت اوست. او در آلبوم شباهنگ قطعاتی از موسیقی قدما را در سه‌گاه و اصفهان تنظیم و اجرا نمود که مورد توجه قرار گرفت. این قطعات شامل آثار استادانی چون استاد اصغر بهاری، رکن‌الدین مختاری، یوسف فروتن و سعید هرمزی بود. همچنین او در آلبوم کاروان صبا قطعات استاد ابوالحسن صبا را با شیوه اجرایی مختص سه‌تار تنظیم کرد و خود به اجرای آنها پرداخت. مسعود شعاری همچنین به امر آموزش نیز پرداخت و با تاسیس مرکز آموزشی همساز شاگردان بسیاری تربیت نمود. او در ادامه مسیر نوازندگی اش دست به تجربیاتی در موسیقی تلفیقی زد که تاکنون منجر به خلق چهار آلبوم : سیر، انتظار، در سایه باد و رهاب شده است. در این آثار وی تلاش کرده است تا گفتگویی شنیدنی میان سه‌تار و سازهای غیر ایرانی ایجاد کند که کاملا موفق به این امر شده است "
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textVwefiew35swefefwhofari"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:textSize="18dp"
+                android:text="منابع"
+                 />
+            <TextView
+                android:id="@+id/tsefextVwefilfrnmwew35swefefwhofari"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="به نقل از محمدرضا لطفی، بروشور کاست انتظار اثر مسعود شعاری"
+                />
+            <TextView
+                android:id="@+id/tsefexwtVwefilfwrnmwew35swefeweffwhofari"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="http://www.mshaari.com/"
+                android:gravity="right"
+                android:layout_marginBottom="40dp"
+                />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

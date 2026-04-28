@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Jalase_aval">
+
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_below="@+id/linearLayout"
+        android:layout_centerHorizontal="true"
+        app:srcCompat="@drawable/kerm_sol" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="#F0F0F0"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/ertebat_soal_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/ic_ertebat" />
+
+        <ImageView
+            android:id="@+id/image_v3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="5"
+            app:srcCompat="@drawable/behhhh" />
+
+        <ImageView
+            android:id="@+id/nokat_image_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/ic_nokat" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/imageView2"
+        android:layout_marginTop="25dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mafahim"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="مفاهیم اولیه"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tarz"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="طرز دست گرفتن ساز"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/pa"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="نحوه پا زدن"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/mezrabzani1"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="مضراب زنی"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/angoshtgozari1"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="انگشت گذاری"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/ketab1"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="کتاب هنرستان"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/gooshi1"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingRight="20dp"
+                android:text="گوشی"
+                android:textColor="#2e975d"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

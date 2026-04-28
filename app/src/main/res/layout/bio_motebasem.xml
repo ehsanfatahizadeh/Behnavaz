@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Motebasem">
+
+    <TextView
+        android:id="@+id/textView28"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_motebasem"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="حمید متبسم"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_motebasem"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/motebassem_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_motebasem"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView35motebasem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="حمید متبسم در بیست و چهار مرداد سال هزار و سیصد و سی و هفت در شهر مشهد دیده به جهان گشود. وی در اوان کودکی آموزش تار را نزد پدرش علی متبسم آغاز کرد و سپس از اساتید بزرگ زمان خویش نظیر حبیب‌الله صالحی، زیدالله طلوعی، هوشنگ ظریف، محمدرضا لطفی و حسین علیزاده بهره جست. وی به طور مداوم با کانون چاووش و گروه عارف همکاری داشت و پس از مهاجرت به آلمان گروه موسیقی دستان و چکاوک را به همراه دیگر هنرمندان راه‌اندازی کرد. از دیگر فعالیت‌های وی تأسیس انجمن تار و سه‌تار، برگزاری سمینارهای موسیقی سالانه و تشکیل گروه مضراب و پردیس است. حمید متبسم در سال هزار و سیصد و هشتاد و هفت  ارکستر بزرگ سازهای ایرانی مشتمل بر چهل  نوازنده و خواننده کر را با همکاری بهرنگ تنکابنی تأسیس کرد. این ارکستر به منظور اجرای قطعه سیمرغ اثری از ایشان برای ارکستر بزرگ، گروه کر و به خوانندگی همایون شجریان تأسیس شد و کار خود را از پاییز هزار و سیصد و هشتاد و هشت  با رهبری محمدرضا درویشی آغاز کرد و در مرداد سال هزار و سیصد و هشتاد و نه  اولین اجرای سیمرغ در استادیوم تنیس مجموعه ورزشی انقلاب به روی صحنه رفت. این اثر یک بار دیگر در تابستان هزار و سیصد و نود  در تالار وحدت به رهبری آهنگساز اثر به روی صحنه رفت و پس از آن در مهر همان سال به رهبری هومن خلعتبری دو کنسرت دیگر از سیمرغ در شهرهای هرلن و لاهه در کشور هلند برگزار شد."
+                android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/textView35motsalkdsdebasemebasem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="منابع"
+                android:textSize="18dp"
+                 />
+            <TextView
+                android:id="@+id/textView3eafdaf5motaefsaalkdsdebasemebasem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="http://www.motebassem.com"
+                android:gravity="right"
+
+                />
+            <TextView
+                android:id="@+id/textView3eafdaf5motaefsaalkplxcdsdebasemebasem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="http://www.dastan.net/"
+                android:gravity="right"
+                />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

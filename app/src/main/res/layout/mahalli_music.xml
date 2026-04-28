@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Mahalli_Music">
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_mahalli_music"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/mahalli_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <TextView
+        android:id="@+id/textView38"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/profile_image_mahalli_music"
+        android:layout_centerHorizontal="true"
+
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:text="موسیقی محلی"
+        android:textColor="#000000"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_mahalli_music"
+        android:layout_marginTop="90dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/texwtView39mdwdwdahalli"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="اغلب فرهنگ‌هاى پيشرفته علاوه بر موسيقى به اصطلاح سنتى خود، داراى موسيقى ديگرى نيز هستند که به آن موسيقى محلى گفته مى‌شود. موسيقى همهٔ احتياجات مردم را در خود منعکس مى‌کرده است و به تمام شئون فردى و اجتماعى تعلق داشته است. در فرهنگ‌هاى اواخر عصر حَجَر، موسيقى‌دان شفادهنده‌اى است که سلامتى را به انسان بازمى‌گرداند. اين ديدگاه در فرهنگ بسيارى از نقاط جهان و از جمله بخش‌هاى قابل توجهى از ايران ديده مى‌شود. اين بخش از فرهنگ موسيقى احتمالاً جزء فرهنگى کلى‌تر است که قدمت آن به دوران حجر مى‌رسد. در تاريخ‌هاى رسمى هنر از اين گونهٔ موسيقى به ندرت ذکرى به بيان آمده است؛ در حالى‌که بازتاب زندگى عملى و سادهٔ پيشينيان محسوب مى‌شود موسيقى محلى در قلمرو شاخه‌اى يا گونه‌اى از فرهنگ و هنر قرار مى‌گيرد که به آن فرهنگ عامه مى‌گويند. از ويژگى‌هاى موسيقى بومي، سادگى و بى‌پيرايه بودن آن است در موسيقى بومى يا محلى ايران از يک‌سو نقش هنرهاى اوليه، باورها، احساسات و به‌طورکلى زندگى گذشتگان را مى‌توان بازيافت و از سوى ديگر جلوه‌هاى طبيعت را جزء اصلى موسيقى محلى ايران را ترانه‌ها تشکيل مى‌دهند. در بسيارى از اين ترانه‌ها يادى از افسانه‌ها و داستان‌هاى آشناى محلى شده است. در روزگاران گذشته بين شعر و موسيقى پيوندى بسيار عميق و استوار وجود داشته است. با آنکه موسيقى محلى به مناسبت نامش چنين بنظر مى‌رسد که در هر محلى بايد رنگ و بوى مخصوص به‌خود داشته باشد و در بسيارى از موارد همينطور است؛ اما پژوهشظهاى انجام شده نشان مى‌دهد که در عين حال با داشتن چنين ويژگي، بين موسيقى بومى نقاط مختلف ايران، شباهت‌هايى وجود دارد. از ويژگى‌هاى موسيقى محلى در ايران کارآيى آن در مراسم مذهبى است. بنابر آنچه در تاريخ آمده مغ‌ها در دورهٔ هخامنشى نيايش‌هاى خود را با آهنگ مى‌خوانده‌اند. موسيقى‌سازى به قدر موسيقى آوازى محلى نتوانسته رشد کند؛ چون موسيقى آوازى از لحاظ تاريخى مقدم بوده و بشر به آسانى توانسته در هر شرايطى و يا در هر مکانى آواز بخواند؛ اما سازها در مراحل پيشرفته‌تر تمدن و به‌تدريج ساخته شده‌اند و سپس مورد استفاده قرار گرفته‌اند. سازهاى بومى و محلى به‌دليل باقى ماندن ساختار اوليه و اصيل آنها و يا لااقل مقدار زيادى از آن ويژگى‌ها در حد خود به شناخت سازشناسى و در نتيجه تاريخ موسيقى ايران کمک مى‌کنند."
+                android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/tdextVieww39mahawdwdlli"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:textSize="18dp"
+                android:text="منابع"
+                />
+
+            <TextView
+                android:id="@+id/tdextVdwdieww39mwahawdwdlli"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="right"
+                android:text="hamshahrionline.ir" />
+
+            <TextView
+                android:id="@+id/tedeeeeextVdwdieww39mwahawdwdlli"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="40dp"
+                android:gravity="right"
+                android:text="irajmohtasham.blogsky.com" />
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

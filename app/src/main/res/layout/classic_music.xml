@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Classic_Music">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:orientation="horizontal">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/circleImageView5"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"
+                android:layout_weight="1"
+                android:src="@drawable/motzart_classic"
+                app:civ_border_color="#FF000000"
+                app:civ_border_width="2dp" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/circleImageView6"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"
+                android:layout_weight="1"
+                android:src="@drawable/bethoven_classic"
+                app:civ_border_color="#FF000000"
+                app:civ_border_width="2dp" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/circleImageView7"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"
+                android:layout_weight="1"
+                android:src="@drawable/bach_classic"
+                app:civ_border_color="#FF000000"
+                app:civ_border_width="2dp" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/circleImageView8"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"
+                android:layout_weight="1"
+                android:src="@drawable/tchaikovski_classic"
+                app:civ_border_color="#FF000000"
+                app:civ_border_width="2dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textView35"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:gravity="center"
+            android:text="موسیقی کلاسیک"
+            android:textColor="#000000"
+            android:textSize="16dp"
+            android:textStyle="bold" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="50dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="40dp"
+                android:layout_marginRight="40dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textView36"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:gravity="center"
+                    android:text="کلاسیک از واژه کلاسیوس  به معنای شاهانه گرفته شده است. موسیقی کلاسیک نامی است که به سنت موسیقی هنری غرب داده شده‌است. این نام‌گذاری دقتی ندارد و کوشش‌ها و بحث‌های زیادی برای مشخص کردن معنی آن صورت می‌گیرد. معمولاً شروع این موسیقی را از سده های میانی می‌دانند. واژه ي کلاسيک و کلاسيسم , معمولاً به يک دوره از موسيقي اطلاق شده است, امّا اغلب با معاني مختلف, در اصل عنوان سبک يک دوره ي خاص يا سبک مشخصي از موسيقي نيست. ولي از سوي ديگر, واژه ي کلاسيک بر پديده اي اطلاق مي شود که مي تواند در اکثر دوره هاي مختلف تاريخ موسيقي به کار برود و تکرار شود, مثلاً آوازهاي شوبرت در آلمان نسبت به قرن نوزدهم نمونه ي کلاسيک به شمار مي آيد، در حالي که شوبرت از نظر تاريخي آهنگساز دوره ي رمانتيک محسوب مي شود و افکار و عقايدش نيز رمانتيک است .بنابراين معني واژه ي کلاسيک در ارتباط با يک قطعه ي مشخص يا اصولاً مقوله ي آهنگسازي مي تواند کاملاً با معني آن در رابطه با سبک يک دوره از تاريخ موسيقي متفاوت باشد. با چنين برداشت مشابهي مي توان گفت که پالسترینا آهنگساز قرن شانزدهم, قرن ها به عنوان نمونه ي کلاسيک موسيقي کليسايي مد نظرقرار داشته و آثارش مدل اصلي براي ديگر آهنگسازان بوده است . واژه ي کلاسيک در موارد استعمال کلي آن, هنگامي مفهومي بهتر و مفيدتر خواهد داشت که در ارتباط با نوع به خصوصي از آثار موسيقيایی  قرار گيرد. در اين مفهوم مي توان بتهوون را استاد کلاسيک در خلق سمفوني، سونات پيانو،کوارتت زهي محسوب گيرد. فرق ميان کلاسيک به عنوان يک راه حل قاطع و استوار براي مسئله ي نقش خلاق در يک اثر هنري يا مقوله ي آهنگسازي از يک طرف و به عنوان يک مفهوم در تاريخ سبک ها از طرف ديگر، هميشه ستيز و اختلاف دايمي را به وجود مي آورد که آثار آن نيز امروزه وجود دارد . تاريخ نويسان قرن نوزدهم، کلمه ي کلاسيک را در آلمان به سبک دوره اي که با نسل کوانتس و هانس و بعداً پسران باخ و معاصرين آن ها شروع شد، اطلاق مي کنند و در ايتاليا به سبک موسيقي دمينيکو اسکارلاتي و معاصرينش. آواخر اين دوره را به طور واضح نمي توان معين کرد، زيرا جدال بين کلاسيک و رمانتيک تا قرن نوزدهم و حتي قرن بيستم  ادامه داشت. اين که چه وقت و کجا کلمه ي کلاسيک وارد فرهنگ موسيقي شد نيز به طور کامل روشن نيست . تعريف کلاسيک در ادبيات تا حدي بغرنج و گنگ است ولي اين تعريف در موسيقي پيچيده تر مي شود .شايد يکي از قدم هايي که به سوي موسيقي کلاسيک برداشته شد، آزاد شدن اثر موسيقي از قيد و بند تقليدها، بيان ،معرفي، در خدمت بودن حتي سرگرمي هاي اجباري بود و نتيجتاً خود اصل موسيقي مد نظر قرار گرفت. پس براي اولين بار در موسيقي اين فکر و ايده ظهور کرد که موسيقي در حقيقت همانند ديگر هنرها مقصود و هدفی ندارد، بلکه صرفاً به خاطر خودش وجود دارد . در واقع موسيقي به خاطر خود هنر موسيقي . به عبارت ديگر، در دوره ي کلاسيک با ايده هنر به خاطر هنر برخورد مي شد که از آن زمان تا کنون هم خيال همراه موسيقي جريان دارد . در کلاسيک هر چيز خارق العاده و افراطي کنار گذاشته شد و بيان موسيقيايي بيشتر با تاکيد بر کمال، تماميت و اعتبار جهاني با استفاده از عوامل ساده و قابل فهم تثبيت شد . مهم ترين ويژگي اوايل دوره ي کلاسيک،ساده کردن هر چه ممکن تمام فرم هاي موسيقي و عوامل سبکي است. در موسيقي دوره ي کلاسيک ملودي به عنوان يک عامل اساسي و پايدار جلوه گر مي شود و تئوري ملوديک مهم ترين مسئله اي بود که موسيقيدانان به آن مي پرداختند . تقسیم بندی دوره های موسیقی کلاسیک تا حدی شبیه تقسیم بندی دوره های هنرهای دیگر در اروپاست ولی زمان این دوره ها برای هنرهای مختلف مقداری متفاوتند. به هر حال موسیقی کلاسیک را میشود به شش دوره تقسیم کرد. دوره اول دوره قرون وسطایی  و دوره دوم یعنی رنسانس  آنچنان در موسیقی کلاسیک دارای اهمیت نیست  چرا که تحولات در زمینه سازها و همین طور ثبت آثار خیلی چشمگیر نیست. اما بعد از رنسانس، موسیقی کلاسیک همانند بقیه هنرها در اروپا به چهار دوره زمانی تقسیم میشود. تقسیم بندی دوره های هنری - از جمله موسیقی - بعد از رونسانس چهار دوره اصلی در نظر گرفته میشود. اول سبک باروک ، دوم دوره کلاسیک ، سوم رمانتیک و بالآخره موسیقی مدرن یا همین موسیقی عصر حاضر. چهره های بزرگ این دوره ها شامل آهنگسازان اتریشی هایدن و موتسارت و آهنگساز آلمانی یعنی بتهوون هست. شاید موتسارت و بتهوون به همراه باخ سه چهره برتر کل تاریخ موسیقی کلاسیک باشند. هچنین آهنگسازان بزرگ دیگر نیز دراین دوره ها شهرت پیدا کردند به نام های: شوبرت،شوپن،شومان،برامس،یوهان اشتراوس،پاگانینی،روسینی، چایکوفسکی، بیزه، وردی، وگنر، لیست، مندلسون، البنیز، دورژاک، افن باخ، سن سان، گریگ، الگار، دبوسی، موسرگسکی، ریمسکی کورساکف و مالر از موسیقیدانان مشهور این دوره هستند. "
+                    android:textColor="#2e975d"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/textVifwfew3432rqdfgwaewqwefqwef36"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    android:text="منابع"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/textVifwfew34efqwefwqefqwef32rqdfgwaew36"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="40dp"
+                    android:layout_marginTop="20dp"
+                    android:gravity="right"
+                    android:text="musicjj.blogfa.com" />
+
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+</RelativeLayout>

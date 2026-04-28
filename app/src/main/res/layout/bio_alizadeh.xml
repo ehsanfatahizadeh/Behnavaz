@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Alizadeh">
+
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image1"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/alizadeh_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <TextView
+        android:id="@+id/textView28"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image1"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="حسین علیزاده"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image1"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textViewalizadeh1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text=" علیزاده در سال سال هزار و سیصد و سی در منطقه سید نصر الدین بازار تهران از پدری اهل ارومیه و مادری اهل تهران متولد شد. پس از تحصیل در هنرستان موسیقی به دانشکدهٔ هنرهای زیبای دانشگاه تهران رفت و هم‌زمان در مرکز حفظ و اشاعهٔ موسیقی به یادگیری و اجرای کنسرت پرداخت. او نزد هوشنگ ظریف، حبیب‌الله صالحی، محمود کریمی، علی اکبر شهنازی، داریوش صفوت، نورعلی برومند، سعید هرمزی، یوسف فروتن و عبدالله دوامی موسیقی آموخته‌است و در سال‌های آغازین دههٔ هزار و سیصد و شصت خورشیدی در دانشگاه آزاد برلین نیز تحصیل کرده‌است."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="علیزاده در سال هزار و سیصد و چهل و هفت عضو ارکستر رودکی بود. دو کنسرت او در جشن هنر شیراز آغاز راه او به عنوان یکی از وزنه‌های موسیقی ایرانی بود. او با عضویت در کانون چاووش همراه با دیگر استادان موسیقی ایران از جمله محمدرضا لطفی و پرویز مشکاتیان آثار جاودانه‌ای در موسیقی ایران به نام مجموعه آلبوم‌های چاووش اجرا کرد و نیز با آموزش به هنرجویان موسیقی تأثیر مهمی در تربیت موسیقی‌دانان و نوازندگان پس از انقلاب گذاشت. علیزاده در اوایل دههٔ هفتاد ریاست هنرستان موسیقی را بر عهده داشت. وی تا سال هزار و سیصد و هشتاد و چهار با محمدرضا شجریان در قالب گروهی چهار نفره همراه با کیهان کلهر و همایون شجریان به برگزاری کنسرت و اجرای برنامه در کشورهای مختلف مشغول بود. حسین علیزاده دارای دو فرزند به نام‌های صبا نوازنده کمانچه و نیما نوازنده رباب و تار است که هم اکنون در گروه هم‌آوایان زیر نظر علیزاده فعالیت دارند."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="حسین علیزاده تا به حال سه بار برای آلبوم‌های فریاد، بی تو به سر نمی‌شود و به تماشای آب‌های سپید نامزد جایزه گرمی در بخش «بهترین آلبوم سنتی جهان» شده‌است. جوایز گرمی معتبرترین جایزه صنعت ضبط و پخش موسیقی در آمریکا محسوب می‌شوند."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="حسین علیزاده چهار بار جایزه بهترین موسیقی فیلم را از جشنواره فیلم فجر برای فیلم‌های گبه، زشت و زیبا، آواز گنجشک‌ها و ملکه بدست آورده است."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="دریافت جایزه بهترین موسیقی متن برای فیلم آسمان زرد کم عمق در جشن انجمن منتقدان سینمای ایران در سال 1392."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="وی در هفتم آذر هزار و سیصد و نود و سه در نامه‌ای، بدون ذکر دلیل روشن، از دریافت «نشان شوالیه هنر و ادب فرانسه» اعلام انصراف کرد و نوشت که «خود را بی‌نیاز از دریافت هر نشانی» می‌داند. علیزاده در عین حال گفته است که «هدیه ملت بافرهنگ فرانسه» را «ارج می‌نهیم». او در نامه خود گفت اگر سفیر سیاسی و فرهنگی کشور فرانسه هدیه ملت بافرهنگ فرانسه را به سینه هنرمندان بزرگ ما نصب می‌کند، آن را ارج می‌نهیم و ما نیز ستایش می‌کنیم ستارگان پرافتخار تاریخ خود را. علیزاده با این حال با لحنی انتقادآمیز اضافه کرد که «شاید اگر در دیار ما توجه و درک از هنر والای موسیقی نزد مسئولان می‌بود، یک هدیه و عنوان غیرخودی این همه انعکاس نداشت. وقتی در فضای هنری نور کافی نباشد، چراغی کوچک خورشید می‌شود  او در پایان‌نامه خود نوشت ضمن قدردانی از مسئولان کشور و سفارت فرانسه، به احترام مردم هنرپرور و هنردوست ایران، به نام حسین علیزاده قناعت کرده، تا آخر عمر به آن پیشوند یا پسوندی نخواهم افزود. حسین علیزاده در نامه خود دلیل روشنی برای این اقدام ذکر نکرد."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizadeh7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="دریافت جایزهٔ دو سالانهٔ موسیقی جهانی آسیا از بنیاد مرکز موسیقی جهان در کره‌جنوبی . این جایزه به هنرمندانی که باعث ارتباط کشورشان با دیگر نقاط جهان، به‌ویژه کشورهای آسیایی شده‌اند، اهداء می‌شود."
+                android:textColor="#2e975d" />
+
+            <TextView
+            android:id="@+id/textViewalizadeh8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="سلانه سازی است که زیر نظر علیزاده توسط سیامک افشاری ساخته شده‌است و صدایی شبیه عود و تار دارد. ابداع مقام داد و بیداد که از ترکیب گوشهٔ داد از دستگاه ماهور و گوشهٔ بیداد از دستگاه همایون است، از دیگر ابتکارهای حسین علیزاده است."
+            android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewalizasvsacefasefcaefcafadeh8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:textSize="18dp"
+                android:text="منابع"
+                />
+            <TextView
+                android:id="@+id/textViewalizabhdsvsacefasedgbvfcaefcafadeh8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="جلد نوار هجرانی"
+                />
+            <TextView
+                android:id="@+id/textViewalizasvsacefasefcrgsrgfsrfsfsefsefaefcafadeh8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:text="جلد نوار نینوا"
+                />
+            <TextView
+                android:id="@+id/textViewwsgrwsgfrwsgrfalizasvsacefasefcrgsrgfsrfsfsefsefaefcafadeh8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:text="جلد نوار شور انگبز"
+                />
+            <TextView
+                android:id="@+id/textViewwsgrw2aef3sgfrwsgrfal32zasvsac2efasefcrgsrfeagfsrfsfsefsefaefcafadeh8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:text="http://www.sourehcinema.com/"
+                android:layout_marginBottom="40dp"
+                android:gravity="right"
+                />
+
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+
+</RelativeLayout>

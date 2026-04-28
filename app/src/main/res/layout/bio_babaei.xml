@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Babaei">
+
+
+    <TextView
+        android:id="@+id/textView28babaei"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_babaei"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="بهداد بابایی"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_babaei"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/babaei_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_babaei"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView36babaei"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="بهداد بابایی در سال هزار و سیصد و پنجاه و دو  در نیشابور به دنیا آمد. او آموزش سه‌تار را از هفت سالگی  نزد دایی خود، پرویز مشکاتیان آغاز کرد. او همچنین از آموزش‌های محمد فیروزی و زیدالله طلوعی بهره برد. بابایی، پس از فراگیری ردیف میرزاعبدالله، ردیف آقا حسینقلی را نیز نزد داریوش پیرنیاکان آموخت. او همچنین، تئوری موسیقی و سلفژ را نزد محمدرضا درویشی آموزش دید و به مدت دو سال نیز از کلاس‌های دورهٔ عالی محمدرضا شجریان در زمینهٔ جواب آواز استفاده کرد. بهداد بابایی در سال هزار و سیصد و هفتاد و سه  به عنوان تک‌نواز به عضویت گروه عارف در آمد. او با خوانندگان برجسته‌ای همچون محمدرضا شجریان در آلبود در خیال ، ایرج بسطامی در آلبوم بداهه خوانی و بداهه نوازی ، حمیدرضا نوربخش، شهرام ناظری و علی جهاندار به عنوان تک‌نواز همکاری کرده‌است. او با گروه‌های عارف و شهنازی، کنسرت‌هایی در داخل و خارج کشور داشته‌است. بابایی سابقهٔ تدریس در دانشگاه هنر را دارد و هم‌اکنون مدیریت کانون موسیقی عارف را به‌عهده دارد."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView36osjrbabaei"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:layout_marginTop="40dp"
+                android:text="منابع"
+
+                />
+            <TextView
+                android:id="@+id/tefewxtView36osjrwfgrebabaei"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="http://www.sonnati.ir"
+                android:gravity="right"
+
+                />
+
+            <TextView
+                android:id="@+id/tedfewxttreView3fw6osjrwfgrebabaei"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="http://www.artmusic.ir"
+                android:gravity="right"
+                />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

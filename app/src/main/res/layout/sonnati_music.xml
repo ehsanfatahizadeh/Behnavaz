@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff">
+
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_shajarian"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/sharjarian"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <TextView
+        android:id="@+id/textView37"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/profile_image_shajarian"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:gravity="center"
+        android:text="موسیقی سنتی"
+        android:textColor="#000000"
+        android:textSize="16dp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_shajarian"
+        android:layout_marginTop="70dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView38sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="در ایران باستان هنگام برآمدن و فرو رفتن خورشید گروهی به نواختن طبل و کوس و کرنا می‌پرداختند. در اوستا بخش یسنا‌ها آمده که پزشکان بیماران خود را با موسیقی ایرانی درمان می‌کردند. در آن دوران سه نوع موسیقی آئینی یا دینی ، بزمی و رزمی مرسوم بوده‌است، همچنین در جشن‌های طبیعت و روزهای تاریخی و ملی نواها و موسیقی ایرانی ویژه‌ای اجرا می‌شد. در دوران هخامنشیان سرودها و ترانه‌هایی به نام هوره در جنگ‌ها و جشن‌ها اجرا می‌کردند که امروزه در ایلام و سرزمین‌های غرب ایران با همین نام رایج است. در دوران ساسانیان به ویژه بهرام گور و خسرو پرویز موسیقی‌دان‌هایی زیر نظر وزیر دربار خرم باش کار می‌کردند. در جشن‌های بزرگ، این نوازندگان و خنیاگران نواها و آهنگ‌های گوناگون اجرا می‌کردند. در شاهنامه آمده بهرام گور تعداد ده هزار لوری یا خنیاگر  از هند برای شادی و پایکوبی مردم به ایران آورد. مشهورترین موسیقی‌دان‌های این دوران قبل از اسلام به شرح زیر بودند :"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView39sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="باربد ، سرکش ، رامتین ، بامشاد ، آفرین ، نکیسای چنگ نواز"
+                android:textColor="#2e975d" />
+
+
+            <TextView
+                android:id="@+id/textView40sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="باربد برای هر روز هفته نوایی ساخت که به هفت خسروانی معروف است. همچنین برای هر روز ماه سی لحن یا سی دستان و برای سیصد و شصت  روز سال غیر از پنجه دزدیده، سیصد و شصت آهنگ یا سیصد و شصت دستان ساخت. آهنگ جامه دران که در ردیف موسیقی ایرانی است از ساخته‌های نکیسا است که با چنگ نواخته‌است. دستان دیگری به نام دستگاه راست است که باربد آن را ساخت و امروز جز دستگاه‌های هفت‌گانه موسیقی ایرانی است، همچنین باید به آهنگ‌ها و دستان نوروز بزرگ، آرایش خورشید، ماه بر کوهان ، کین ایرج، سوگ سیاوش و گنج باد، گنج کاووس، تخت تاقدیس، فرخ روز، سوگ شیدیز و باغ شیرین اشاره کرد. موسیقی سنتی ایرانی، شامل دستگاه‌ها، نغمه‌ها، و آوازها، از هزاران سال پیش از میلاد مسیح تا به امروز سینه به سینه در متن مردم ایران جریان داشته، و آنچه دل‌نشین‌تر، ساده‌تر و قابل‌فهم تر بوده‌است امروز در دسترس است، بخش بزرگی از آسیای میانه، افغانستان، پاکستان، جمهوری آذربایجان، ارمنستان، ترکیه، و یونان متأثر از این موسیقی است و هرکدام به سهم خود تأثیراتی در شکل گیری این موسیقی داشته‌اند، از موسیقی‌دان‌ها یا به عبارتی نوازندگان موسیقی در ایران باستان می‌توان به باربد و نکیسا و رامتین اشاره کرد. موسیقی ردیف دستگاهی امروز ایران از دورهٔ آقا علی‌اکبر فراهانی   باقی مانده‌است. آقا علی اکبر فراهانی به‌واسطهٔ میرزا تقی خان فراهانی برای نشر موسیقی ایرانی به دربار دعوت شد. سپس این موسیقی توسط آقا غلامحسین  به دو پسر علی‌اکبرخان به نام‌های میرزا حسینقلی و میرزا عبدالله، آموخته شد و آنچه از موسیقی باستانی ایران امروزه مورد استفاده‌تر و معروف‌تر است، دسته‌بندی موسیقی توسط این دو استاد در قالب مجموعه نواخته‌ها و آموزش هایشان است که به نام ردیف موسیقی نامیده می شود. ردیف در واقع مجموعه‌ای از مثال‌های ملودیک در موسیقی ایرانی است که تقریباً با واژهٔ رپرتوار در موسیقی غربی هم‌معنی است. یک مجموعهٔ ردیف، مجموعه مثال‌هایی موسیقایی از هر کدام از گوشه‌های یک دستگاه‌است که بیانگر نسبت نت‌های مورد استفاده در آن گوشه و حال و هوای احساسی آن است. گردآوری و تدوین ردیف به شکل امروزی از اواخر سلسلهٔ زند و اوایل سلسلهٔ قاجار آغاز شده‌است. یعنی در اوایل دورهٔ قاجار سیستم مقامی موسیقی ایرانی تبدیل به سیستم ردیف دستگاهی شد و جای مقام‌های چندگانه را هفت دستگاه و پنج آواز گرفت. از اولین راویان ردیف می‌توان به خاندان فراهانی یعنی آقا علی اکبر فراهانی – میرزا عبدالله – آقاحسینقلی و… اشاره کرد. ردیف‌هایی که اکنون موجودند شامل ردیف میرزا عبدالله، ردیف آقاحسینقلی، ردیف ابوالحسن صبا، ردیف عالی علی اکبر شهنازی، ردیف موسی معروفی، ردیف دوامی، ردیف طاهرزاده، ردیف محمود کریمی، ردیف سعید هرمزی، ردیف مرتضی نی‌داوود و… هستند. امروزه، ردیف میرزا عبدالله، ردیف صبا، ردیف شهنازی و دوامی کاربری بیشتری دارند و بیشتر در مکاتب درس موسیقی آموزش داده می‌شوند. هر دستگاه موسیقی ایرانی، توالی‌ای از پرده‌های مختلف موسیقی ایرانی است که انتخاب آن توالی حس و شور خاصی را به شنونده انتقال می‌دهد. هر دستگاه از تعداد بسیاری گوشه موسیقی تشکیل شده‌است و معمولاً بدین شیوه ارائه می‌شود که از درآمد دستگاه آغاز می‌کنند، به گوشهٔ اوج یا مخالف دستگاه در میانهٔ ارائه کار می‌رسند، سپس با فرود به گوشه‌های پایانی و ارائهٔ تصنیف و سپس رِنگی اجرای خود را به پایان می‌رسانند. موسیقی سنتی ایران شامل هفت دستگاه و پنج آواز است. هفت دستگاه ردیف موسیقی سنتی ایرانی عبارت‌اند از: دستگاه شور دستگاه سه‌گاه دستگاه چهارگاه دستگاه همایون دستگاه ماهور دستگاه نوا دستگاه راست‌پنج‌گاه "
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView41sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="آواز معمولاً قسمتی از دستگاه مورد نظر است که می‌توان آنرا دستگاه فرعی نامید. آواز از نظرفواصل با دستگاه مورد نظر یکسان یا شبیه بوده و می‌تواند شاهد و یا ایست متفاوتی داشته باشد. به‌طور مثال آواز دشتی از متعلقات دستگاه شور و از درجه پنجم آن بوده و به عنوان مثال اگر شور سل را در نظر بگیریم، دارای نت شاهد و ایست ر  می‌باشد. بدین ترتیب در آواز شور ملودی با حفظ فواصل دستگاه شور روی نت ر  گردش می‌کند و در نهایت روی همان نت می‌ایستد. به‌طور کلی هر آواز پس از ایست موقت روی ایست خودش، روی ایست دستگاه اصلی در اینجا شور  باز می‌گردد. آوازهای متعلق به دستگاه موسیقی ایرانی پنج تا هستند و عبارت‌اند از: "
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView42sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="آواز ابوعطا، متعلق به دستگاه شور"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView43sonnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="آواز بیات ترک ، متعلق به دستگاه شور"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView44soncnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="آواز افشاری، متعلق به دستگاه شور"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView45sonvvvvvvvnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="آواز دشتی، متعلق به دستگاه شور"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textView46sonnxfhxcfnhjati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="آواز بیات اصفهان، متعلق به دستگاه همایون"
+                android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/textView46soqwefqfqngsnati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="منابع"
+                android:textSize="18dp"/>
+
+            <TextView
+                android:id="@+id/textView46soqwefqfqnndzfsgati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="40dp"
+                android:layout_marginTop="20dp"
+                android:gravity="right"
+                android:text="www.asemooni.com" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

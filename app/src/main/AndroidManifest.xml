@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.ehsanfatahizadehgmail.behnavaz2s">
+
+
+
+
+    <!--<uses-sdk-->
+        <!--tools:overrideLibrary="co.ronash.pushe" />-->
+    <!--<permission-->
+        <!--android:name="com.ehsanfatahizadehgmail.behnavaz2s.permission.C2D_MESSAGE"-->
+        <!--android:protectionLevel="signature" />-->
+    <!--<uses-permission android:name="android.permission.READ_PHONE_STATE"/>-->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.farsitel.bazaar.permission.PAY_THROUGH_BAZAAR" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".Splash"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Mohtava"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Videos_act"
+            android:configChanges="orientation"
+            android:screenOrientation="landscape" />
+        <!-- <activity -->
+        <!-- android:name=".Chat_Room" -->
+        <!-- android:configChanges="orientation" -->
+        <!-- android:screenOrientation="portrait" /> -->
+        <!-- <activity -->
+        <!-- android:name=".Login" -->
+        <!-- android:configChanges="orientation" -->
+        <!-- android:screenOrientation="portrait" /> -->
+        <!-- <activity -->
+        <!-- android:name=".Ijad_hesab" -->
+        <!-- android:configChanges="orientation" -->
+        <!-- android:screenOrientation="portrait"></activity> -->
+        <activity
+            android:name=".Asli"
+            android:configChanges="orientation"
+            android:screenOrientation="portrait" />
+
+
+
+    </application>
+
+</manifest>

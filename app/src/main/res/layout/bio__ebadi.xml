@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Ebadi">
+
+
+    <TextView
+        android:id="@+id/textView28"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="احمد عبادی"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/ebadi_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textViewq0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="احمد عبادی در سال هزارو دویستو هشتاد و پنج در تهران به دنیا آمد وی از هفت سالگی مشق سه تار را نزد پدرش شروع کرد و سیزده سال بیشتر نداشت که پدرش میرزا عبدالله فوت کرد و او مشق سه تار را پیش خواهرانش ملوک و مولود و برادرش جواد ادامه داد به گونه‌ای که در هجده سالگی سازش شنیدنی بود با این‌که وی پسر میرزا عبدالله بود نوازندگیش هیچ شباهتی به نوازنده‌های هم دوره خود که اکثراً از شاگردان میرزا عبدالله بودند نداشت و با نوازندگی هنرمندان قدیمی‌تر از خودش متفاوت بود. وی در دوره‌ای که سه تار به خاطر حجم کم به خلوت افراد رفته و در غبار فراموشی فرو رفته بود این ساز را در رادیو معرفی کرد."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewq1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="از شاخص‌های نواخته‌های قدما مضراب‌های پر و با واخوان و بعضاً پرقدرت بود. در آن زمان امکان ضبط از رادیو نبود و اجراها کاملاً زنده انجام می‌شد. عبادی یک بار وقتی که از دوستانش دربارهٔ نواخته‌های خود پرسید  آنها جواب دادند گاهی اوقات نت‌ها دقیق شنیده نمی‌شوند و تداخل دارند و حالت نا خوشایندی ایجاد می‌کنند. عبادی به فکر حل این مشکل افتاد و در نهایت نوازندگی تک سیم را ابداع کرد که سبب شد سه تار نوازی متحول شود. عبادی در نواختن سه‌تار دارای سبک و شیوه‌ای مخصوص به خود بود که کمتر کسی توانسته از عهده تقلید آن بر آید. عده‌ای سبک خاص ساز زدن او را مربوط به امکانات و وسایل صدا برداری زمان وی می‌دانند. مضراب‌های تک سیم و دومضراب‌ها از مشخصه‌های بارز سبک وی هستند. از دیگر شاخصه‌های ساز عبادی بداهه نوازی‌های زیبا و ویبره‌های طولانی و گلیساندوهای به موقع و زیبا که به ساز وی زیبایی‌های خاصی بخشیده است."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewq2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="از کارهایی که او در نوازندگی سه‌تار ایجاد کرد، ابداع کوک‌های مختلف در سه تار است که در آلبوم کوک سه تار آنها راعرضه کرده‌است. قبلاً نوازنده‌ها معمولاً از کوک‌های تار برای سه تار استفاده می‌کردند ولی عبادی این رویه را تغییر داد و ثابت کرد بعضی از این کوک‌ها مناسب سه تار نیستند و دو نوار به عنوان آموزش کوک سه تار منتشر کرد که در آن برای گامهای مختلف و حتی گوشه‌های مختلف کوک معرفی کرد. نکته جالب توجه در نوازندگی عبادی این‌است که او همیشه و کاملاً تک سیم نمی‌زد و به موقع واخوان می‌داد و پر قدرت می‌زد و به موقع تک سیم می‌زد که کاملاً در قطعات ضربی وی مانند ضربی سه گاه و چهارگاه و غیره مشهود است. احمد عبادی مدت‌ها در وزارت پیشه و هنر به تدریس و تحقیق در موسیقی ایرانی و سه تار پرداخت و در جهت معرفی موسیقی ملی ایران کنسرت‌های متعددی در داخل و خارج از کشور از جمله فرانسه ایتالیا آلمان و اتریش داشت که مورد استقبال هنردوستان واقع شده‌است."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewq3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="عبادی شاگردان بسیاری تربیت کرد که از میان آن‌ها مهربانو توفیق و بهنام وادانی و بهداد بابایی را می توان نام برد. او در رادیو نیز فعالیت می‌کرد و صفحه‌ها و کاست‌های زیادی ضبط کرده است از جمله صفحه آواز شور همراه با رضا قلی میرزا ظلی  و همچنین تکنوازی‌ها و بداهه نوازی‌ها و همراهی با نوازندگان و خوانندگان مختلف. همنوازی‌های او با غلامحسین بنان و محمدرضا شجریان آثاری ماندگار در قالب برنامهٔ گل‌ها به جا گذاشته‌است. ایشان همچنین اجرهایی با شهرام ناظری دارند، که برخی از آن‌ها به صورت دیداری یا شنیداری در دسترس است. آنطور که اهل موسیقی از عبادی به خاطر دارند، او فردی معتقد و متدین بود، قبل از ساز زدن وضو می‌گرفت و در روزهای عزاداری و درگذشت امامان شیعه دست به ساز نمی‌زد"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewq4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="همه شاگردانش از قلب رئوف عبادی حکایت می‌کنند. داریوش پیرنیاکان می‌گوید به همین دلیل است که می‌بینیم اکثر نوازنده‌های هم دوره من که در زمان استاد عبادی شاگرد بودند و سازشان سه تار نبود سه تار را به عنوان ساز دوم خود انتخاب کردند و به ان گرایش پیدا کردند که می‌توان به آقایان علیزاده و مشکاتیان و پیرنیاکان و غیره اشاره کرد. استاد با بزرگانی همچون رضاقلی‌میرزا ظلی و غلامحسین بنان و حسین قوامی و محمدرضا شجریان و فرامرز پایور و حسن کسایی و علی تجویدی همکاری داشتند."
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textViewq5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="وی در سال هزارو سیصد و هفتاد و یک درگذشت و در امامزاده طاهر در کرج دفن شدند"
+                android:textColor="#2e975d" />
+
+            <TextView
+                android:id="@+id/textVfewaasefaeffiwefefwwq5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:layout_marginTop="40dp"
+                android:text="  منابع"
+                />
+
+
+            <TextView
+                android:id="@+id/textVfewergfmwprgnmfpownmergwafiwefefwwq5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="  http://www.iranicaonline.org"
+                android:gravity="right"
+                />
+            <TextView
+                android:id="@+id/teefwftVfewawwedfawfiwwefwefefefwwq5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:text="  سرگذشت موسیقی ایران. روح الله خالقی"
+                android:layout_marginBottom="40dp"
+                />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

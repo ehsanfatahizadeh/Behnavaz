@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ffffff"
+    tools:context="com.ehsanfatahizadehgmail.behnavaz2s.Bio_Saket">
+
+
+    <TextView
+        android:id="@+id/textView28saket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_below="@+id/profile_image_saket"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="کیوان ساکت"
+        android:textColor="#000000"
+        android:textStyle="bold" />
+
+    <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_image_saket"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="26dp"
+        android:src="@drawable/saket_bio"
+        app:civ_border_color="#FF000000"
+        app:civ_border_width="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/profile_image_saket"
+        android:layout_marginTop="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:orientation="vertical">
+
+            <TextView
+            android:id="@+id/textView35saket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="کیوان ساکت در سال هزار و سیصد و چهل  در خانواده‌ای فرهنگی در مشهد چشم به جهان گشود. وی از کودکی با تشویق مادر و پدر خویش به موسیقی و نقاشی پرداخت، در نقاشی شاگرد اساتیدی همچون اُستاد صادق‌پور، در طرّاحی، استاد پیراسته، در رنگ و روغن و آبرنگ نیز شاگرد استاد دوّلّو بود. اوّلین درس‌های موسیقی را از دایی خویش منوچهر زمانیان در کارگاه موسیقی کودکان و نوجوانان که در آن زمان از سوی صدا و سیمای وقت به مدیریت مرتضی دلشب در مشهد تأسیس شده بود، فرا گرفت. پس از مدت کوتاهی منوچهر زمانیان به دلیل ادامه تحصیل از مشهد مراجعت کرد. پس از مدتی همشهری و دوست دایی وی، حمید متبسم که در آن زمان در دانش‌سرای هُنر تهران موسیقی تحصیل می‌کرد به مشهد آمده و هم‌زمان در کارگاه موسیقی به تدریس مشغول شد و حدود دو تابستان پیاپی تا پیش از انقلاب مدرس آنجا باقی ماند. با پیروزی انقلاب متبسم به مشهد نقل مکان کرد و دوستی وی با ساکت عمیق و صمیمی شد ولی پس از چند مدت وی دوباره به تهران و سپس به خارج از کشور مهاجرت کرد.کیوان ساکت در سال هزار و سیصد و هفتاد و پنج  گروه وزیری را تأسیس کرد و از آن زمان تا کنون آثار زیادی را با این گروه اجرا کرده است. او در سال هزار و سیصد و شصت و نه  به دعوت پرویز مشکاتیان به عنوان نوازنده و تک‌نواز به گروه عارف دعوت شد و حاصل این همکاری آثاری است نظیر افشاری مرکب ، افق مهر ، وطن من با صدای ایرج بسطامی و مقام صبر  از ساخته‌های استاد مشکاتیان با تکنوازی تار و سه‌تار کیوان ساکت و آواز علیرضا افتخاری. از دیگر فعّالیت‌های کیوان ساکت می‌توان به کُنسرت‌های متعدد در داخل و خارج از ایران اشاره کرد. وی اکنون ارکستر بزرگ کیوان ساکت را تأسیس کرده با بیش از شصت  نوازنده و خواننده که در سال‌های اخیر کنسرت‌های متعددی را در تهران با موفقیت اجراء کرده است. به زودی  آلبوم تصویری اجرای وی با سالار عقیلی به بازار هنر روانه خواهد شد. ساکت دربارهٔ ردیف اعتقاد خاصی دارد و ضمن احترام و لزوم یادگیری ردیف قدما برای هنرمندان حرفه‌ای لزوم یک ردیف کاربردی مختصر را برای فراگیری عموم احساس کرده و خود مدتی است دست به کار نوشتن آن شده که به زودی عرضه خواهد شد. این ردیف مشکلات هنرجویان را در درک و دریافت مبانی ردیف تا حد زیادی رفع خواهد کرد. کتاب‌های ردیف نوشته شده توسط ساکت امروزه در اغلب شهرهای ایران توسط مدرسین تار و سه‌تار تدریس می‌شود. ساکت اخیرا در کانادا و شهرهای تورنتو، اتاوا و مونترال کُنسرت‌های موفّقی را داشته است. "
+            android:textColor="#2e975d" />
+            <TextView
+                android:id="@+id/textView35saklkmnfletet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:textSize="18dp"
+                android:text="منابع"/>
+            <TextView
+                android:id="@+id/textView35sakewdadplawpdlpaldwlkmnfletet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="http://www.keivansaket.com/"
+                android:gravity="right"
+                android:layout_marginBottom="40dp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>
